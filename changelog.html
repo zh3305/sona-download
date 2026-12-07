@@ -138,8 +138,40 @@
     <article class="release latest">
       <div class="card">
         <div class="head">
-          <span class="ver">v3.8.12</span>
+          <span class="ver">v3.8.13</span>
           <span class="badge">最新</span>
+          <span class="date">2026-12-07</span>
+        </div>
+
+        <div class="group-title new">新增功能</div>
+        <ul>
+          <li><b>钱包值班台</b>（桌面端）：新增值班操作面板，支持提现审核、熔断、冻结检索、
+            对账查看与单地址归集，关键操作留审计记录</li>
+          <li><b>公众号菜单运行时白名单</b>：菜单项可在后台登记，无需重新发布账号即可生效</li>
+        </ul>
+
+        <div class="group-title imp">体验改进</div>
+        <ul>
+          <li><b>账单详情重做</b>：金额、状态与流水号重新排版，长单号折行不再撑破卡片</li>
+          <li>主题切换与生命周期处理加固，减少切后台再回来时的界面异常</li>
+          <li>桌面端媒体缓存与附件下载优化</li>
+        </ul>
+
+        <div class="group-title fix">问题修复</div>
+        <ul>
+          <li><b>修复跨会话串台</b>：桌面端切换会话时可能显示上一个会话的媒体内容</li>
+          <li><b>资金防双花加固</b>：出金确认、充值幂等与人工调账的并发校验补齐</li>
+          <li>修复 IM 消息在网络抖动时可能丢失的问题</li>
+          <li>修复钱包交互与存储相关的多处异常</li>
+          <li>修复官网下载入口死链</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="release">
+      <div class="card">
+        <div class="head">
+          <span class="ver">v3.8.12</span>
           <span class="date">2026-11-29</span>
         </div>
 
