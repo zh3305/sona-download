@@ -1,44 +1,44 @@
 {
-  "versionName": "3.8.17",
-  "versionCode": 2249,
-  "releaseDate": "2026-12-15",
+  "versionName": "3.8.18",
+  "versionCode": 2250,
+  "releaseDate": "2026-12-18",
   "forceUpdate": false,
-  "notes": "Sona v3.8.17：隐私设置访问密码、查看原图、触发时删除通讯录开关；聊天气泡排版与历史消息同步优化",
+  "notes": "Sona v3.8.18：新增繁体中文、日语、西班牙语、法语；手机息屏保持连接与锁屏来电提醒；桌面端修复启动白屏；钱包与通话体验优化",
   "changelogUrl": "https://zh3305.github.io/sona-download/changelog.html",
   "platforms": {
     "android": {
       "file": "app-arm64-v8a-release.apk",
-      "size": 74125654,
-      "sha256": "ea02f0d75082cc8ccbb2cb6dffa1ebc92ea63d631f825aff3e1aced28db5fac3",
+      "size": 74257238,
+      "sha256": "ad0049e8522be30fe40acf5b811a41b4a8fe9fa5e9058ba16a3736ece6e37bf9",
       "url": "https://github.com/zh3305/sona-download/releases/latest/download/app-release.apk",
-      "versionCode": 2249
+      "versionCode": 2250
     },
     "windows": {
       "file": "Sona-Windows-Setup.exe",
-      "size": 118886945,
-      "sha256": "2fced51030e9269af88891d16479b828217db036e614f8c0b5ea6bd875626377",
+      "size": 118915302,
+      "sha256": "31c1e1191a3a3ab75cf76eac02832f853c69cf3af859aed18b9c060def0a382e",
       "url": "https://github.com/zh3305/sona-download/releases/latest/download/Sona-Windows-Setup.exe"
     },
     "android-arm64": {
       "file": "app-arm64-v8a-release.apk",
-      "size": 74125654,
-      "sha256": "ea02f0d75082cc8ccbb2cb6dffa1ebc92ea63d631f825aff3e1aced28db5fac3",
+      "size": 74257238,
+      "sha256": "ad0049e8522be30fe40acf5b811a41b4a8fe9fa5e9058ba16a3736ece6e37bf9",
       "url": "https://github.com/zh3305/sona-download/releases/latest/download/app-arm64-v8a-release.apk",
-      "versionCode": 2249
+      "versionCode": 2250
     },
     "android-armv7": {
       "file": "app-armeabi-v7a-release.apk",
-      "size": 67401762,
-      "sha256": "b0e49ab51b7e7b0b681dce00e5a29f6b889010d66de6aa031d0c81096605cbe3",
+      "size": 67582498,
+      "sha256": "9f405caf5589e282d36e9ae856aa41f7665dfa8d942e694e3a0b82828bade0e5",
       "url": "https://github.com/zh3305/sona-download/releases/latest/download/app-armeabi-v7a-release.apk",
-      "versionCode": 1249
+      "versionCode": 1250
     },
     "android-x86_64": {
       "file": "app-x86_64-release.apk",
-      "size": 81043316,
-      "sha256": "b3a7d3cb4938e28e2fb582dc7c8a80f63f5bfd4907134386cc5ccdab0c630a85",
+      "size": 81174900,
+      "sha256": "374637ff803cd235042a1c55ea681ac884c8a3a389e8ae203c0685a8817d2652",
       "url": "https://github.com/zh3305/sona-download/releases/latest/download/app-x86_64-release.apk",
-      "versionCode": 4249
+      "versionCode": 4250
     }
   }
 }
